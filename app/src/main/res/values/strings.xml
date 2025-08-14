@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">measurement_converter</string>
+    <string name="mm">convert to millimeter</string>
+    <string name="cm">convert to centimeter</string>
+    <string name="in">convert to inches</string>
+    <string name="input">measurement</string>
+</resources>

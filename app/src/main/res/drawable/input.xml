@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/drawable/round_rect_with_shadow.xml -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Shadow layer -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#33000000"/> <!-- shadow color with transparency -->
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+
+    <!-- Offset the main rectangle to create the shadow effect -->
+    <item android:left="2dp" android:top="2dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" /> <!-- main rectangle color -->
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+
+</layer-list>
